@@ -1,172 +1,302 @@
-
-/* PHONE CHECKER */
-
-.phone_block {
-    background: black;
-    padding: 100px 0;
+/* ==============================
+   ОБЩИЕ СТИЛИ
+   ============================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-.inner_phone_block {
-    margin-top: 50px;
-    display: flex;
-    justify-content: space-evenly;
-    border: 1px solid var(--orange);
-    height: 300px;
-    border-radius: 20px;
-    align-items: center;
+body {
+    background: #000;
+    color: white;
+    font-family: 'Segoe UI', sans-serif;
+    line-height: 1.6;
 }
 
-.form_phone {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
 }
 
-.form_phone button {
-    width: 100%;
-    margin: 20px 0;
-}
-
-/* TAB SLIDER */
-
-.tab_slider {
-    background: black;
-    padding: 100px 0;
-}
-
-.tab_content_block {
-    width: 700px;
-    border: 1px solid var(--orange);
-    padding: 20px;
-    border-radius: 10px;
+h3 {
+    color: var(--orange);
     text-align: center;
+    font-size: 2em;
+    margin-bottom: 20px;
+}
+
+/* ==============================
+   1. PHONE & INN BLOCKS
+   ============================== */
+.phone_block, .inn_block, .tab_slider, .converter, .card_switcher, .weather {
+    padding: 80px 0;
+    background: black;
+}
+
+.inner_phone_block, .inner_inn_block {
     display: flex;
-    align-items: center;
-    flex-direction: column;
     justify-content: center;
-    height: 170px;
+    align-items: center;
+    border: 1px solid var(--orange);
+    border-radius: 16px;
+    padding: 30px;
+    background: #111;
 }
 
-.tab_content_block p {
-    color: white;
-    margin-top: 10px;
-    text-align: justify;
-}
-
-.tab_content_items {
-    width: 400px;
+.form_phone, .form_inn {
     display: flex;
     flex-direction: column;
-    row-gap: 5px;
+    align-items: center;
+    gap: 15px;
+    width: 100%;
+    max-width: 400px;
 }
 
-.tab_content_item {
-    padding: 10px;
-    height: 30px;
-    color: white;
+.form_phone input, .form_inn input {
+    width: 100%;
+    padding: 12px;
     border: 1px solid var(--orange);
-    text-align: center;
-    font-size: 20px;
-    cursor: pointer;
-    display: grid;
-    place-content: center;
+    border-radius: 8px;
+    background: #222;
+    color: white;
+    font-size: 1em;
 }
 
-.tab_content_item_active {
+.form_phone button, .form_inn button {
+    width: 100%;
+    padding: 12px;
     background: var(--orange);
     color: black;
-    font-weight: 600;
-    border: 1px solid white;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.form_phone button:hover, .form_inn button:hover {
+    background: #ff8533;
+}
+
+/* ==============================
+   2. TAB SLIDER (ИСПРАВЛЕНО!)
+   ============================== */
+/* ==============================
+   2. TAB SLIDER — ФОТО 1080:566 (ШИРОКИЙ ФОРМАТ)
+   ============================== */
+.inner_tab_slider {
+    margin-top: 30px;
 }
 
 .tab_contents_block {
     display: flex;
     justify-content: space-between;
-    align-items: center;
-    margin-top: 50px;
+    align-items: flex-start;
+    gap: 30px;
+    flex-wrap: wrap;
 }
 
-/*------CARD SWITCHER------*/
-
-.card_switcher {
-    background-color: black;
-    padding: 100px 0;
-}
-
-.card {
-    width: 500px;
-    height: 150px;
+.tab_content_block {
+    flex: 1;
+    min-width: 300px;
+    max-width: 650px;
     border: 1px solid var(--orange);
-    text-align: center;
+    border-radius: 12px;
+    overflow: hidden;
+    background: #111;
+    box-shadow: 0 4px 15px rgba(255, 102, 0, 0.2);
+    display: none;
+}
+
+.tab_content_block:first-child {
+    display: block;
+}
+
+/* === ГЛАВНОЕ: ФОТО 1080:566 === */
+.tab_content_block img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1080 / 566;        /* ТОЧНО 1080:566 */
+    object-fit: cover;               /* Обрезает ровно по центру */
+    border-bottom: 2px solid var(--orange);
+    border-radius: 12px 12px 0 0;     /* Скругление только сверху */
+    display: block;
+}
+
+/* === ТЕКСТ === */
+.tab_content_text {
+    padding: 20px;
+}
+
+.tab_content_text h4 {
+    color: var(--orange);
+    font-size: 1.5em;
+    margin-bottom: 10px;
+}
+
+.tab_content_text p {
+    color: #ddd;
+    font-size: 1em;
+    text-align: justify;
+}
+
+/* === ВКЛАДКИ === */
+.tab_content_items {
+    min-width: 260px;
     display: flex;
     flex-direction: column;
-    justify-content: space-around;
-    align-items: center;
-    padding: 10px;
+    gap: 10px;
 }
 
-.card p {
-    color: var(--orange);
-    font-size: 20px;
-}
-
-.card span {
-    color: white;
-    font-size: 30px;
-}
-
-.inner_card_switcher {
-    margin-top: 50px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-}
-
-
-/*-------CONVERTER--------*/
-
-
-.converter {
-    padding: 100px 0;
-    background-color: black;
-}
-
-.inner_converter {
+.tab_content_item {
+    padding: 14px 18px;
+    border: 1px solid var(--orange);
+    border-radius: 8px;
+    text-align: center;
+    font-size: 18px;
+    font-weight: 500;
+    cursor: pointer;
+    background: rgba(255, 102, 0, 0.05);
+    transition: 0.3s;
     display: flex;
     align-items: center;
     justify-content: center;
+    min-height: 50px;
+}
+
+.tab_content_item:hover {
+    background: rgba(255, 102, 0, 0.15);
+}
+
+.tab_content_item_active {
+    background: var(--orange);
+    color: black;
+    font-weight: 700;
+    border-color: white;
+    box-shadow: 0 0 15px rgba(255, 102, 0, 0.4);
+}
+
+/* ==============================
+   3. КОНВЕРТЕР
+   ============================== */
+.inner_converter {
+    display: flex;
     flex-direction: column;
-    gap: 30px;
-    margin-top: 50px;
+    gap: 20px;
+    max-width: 400px;
+    margin: 0 auto;
 }
 
 .inner_converter > div {
     display: flex;
     flex-direction: column;
+    gap: 8px;
 }
 
-/*------WEATHER------*/
-
-.weather {
-    padding: 100px 0;
-    background-color: black;
-}
-
-.inner_weather > div {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 10px;
+.inner_converter input {
+    padding: 12px;
+    border: 1px solid var(--orange);
+    border-radius: 8px;
+    background: #222;
     color: white;
-    font-size: 25px;
+    font-size: 1.1em;
+    text-align: center;
 }
 
+/* ==============================
+   4. CARD SWITCHER
+   ============================== */
+.inner_card_switcher {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    flex: 1;
+    min-width: 300px;
+    max-width: 500px;
+    border: 1px solid var(--orange);
+    border-radius: 12px;
+    padding: 20px;
+    background: #111;
+    text-align: center;
+}
+
+.card p {
+    margin: 10px 0;
+    color: var(--orange);
+    font-size: 1.1em;
+}
+
+.card span {
+    color: white;
+    font-size: 1.4em;
+    font-weight: bold;
+}
+
+#btn-prev, #btn-next {
+    padding: 12px 24px;
+    background: var(--orange);
+    color: black;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* ==============================
+   5. ПОГОДА
+   ============================== */
 .inner_weather {
     display: flex;
     flex-direction: column;
     gap: 20px;
+    align-items: center;
+}
+
+.cityName {
+    width: 100%;
+    max-width: 400px;
+    padding: 12px;
+    border: 1px solid var(--orange);
+    border-radius: 8px;
+    background: #222;
+    color: white;
+    font-size: 1.1em;
+    text-align: center;
+}
+
+.inner_weather > div:last-child {
+    text-align: center;
+    font-size: 1.4em;
 }
 
 hr {
     width: 100%;
+    border-color: var(--orange);
+    margin: 10px 0;
 }
+
+/* ==============================
+   АДАПТИВНОСТЬ
+   ============================== */
+@media (max-width: 768px) {
+    .tab_contents_block {
+        flex-direction: column;
+        align-items: center;
+    }
+    .tab_content_items {
+        width: 100%;
+        max-width: 400px;
+    }
+    .inner_card_switcher {
+        flex-direction: column;
+    }
+    .card {
+        width: 100%;
+    }

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 <head>
     <meta charset="UTF-8">
     <title>Lessons</title>
@@ -27,6 +27,7 @@
         </div>
     </div>
 
+    <!-- ==================== PHONE CHECKER ==================== -->
     <div class="phone_block">
         <div class="container">
             <h3>Phone checker Russian Numbers</h3>
@@ -40,6 +41,7 @@
         </div>
     </div>
 
+    <!-- ==================== INN CHECKER ==================== -->
     <div class="inn_block">
         <div class="container">
             <h3>INN checker</h3>
@@ -53,43 +55,80 @@
         </div>
     </div>
 
+    <!-- ==================== TAB SLIDER (НОВЫЙ) ==================== -->
     <div class="tab_slider">
         <div class="container">
-            <h3>tab slider</h3>
+            <h3>Tab Slider</h3>
             <div class="inner_tab_slider">
+
+                <!-- ==== СЛАЙДЫ ==== -->
                 <div class="tab_contents_block">
+
+                    <!-- СЛАЙД 1 -->
                     <div class="tab_content_block">
-                        <h4>Делегирование событий</h4>
-                        <p>В JavaScript делегирование событий - это когда мы используем один обработчик событий для группы элементов...</p>
+                        <img src="img/mejbl.jpg"
+                             alt="Mabel Pines">
+                        <div class="tab_content_text">
+                            <h4>Mabel Pines</h4>
+                            <p>Весёлая и оптимистичная сестра-близнец Диппера. Любит весёлые свитера, конфетты и романтику. Всегда поддерживает брата, хоть и бывает немного наивной.</p>
+                        </div>
                     </div>
+
+                    <!-- СЛАЙД 2 -->
                     <div class="tab_content_block">
-                        <h4>classList</h4>
-                        <p>classList в JavaScript - это свойство, которое позволяет нам работать с классами элемента HTML...</p>
+                        <img src="img/wendyy.jpg"
+                             alt="Wendy Corduroy">
+                        <div class="tab_content_text">
+                            <h4>Wendy Corduroy</h4>
+                            <p>Подросток, работает в «Хижине чудес». Расслабленная, дружелюбная, немного хулиганка. Диппер влюблён в неё. У неё большая семья и строгий отец.</p>
+                        </div>
                     </div>
+
+                    <!-- СЛАЙД 3 -->
                     <div class="tab_content_block">
-                        <h4>add()</h4>
-                        <p>Метод add позволяет добавить новый класс к списку классов элемента...</p>
+                        <img src="img/sten.png"
+                             alt="близнецы Пайнс">
+                        <div class="tab_content_text">
+                            <h4>близнецы Пайнс</h4>
+                            <p>Братья-близнецы, которые всю жизнь были очень разными, но связаны сильной семейной привязанностью.</p>
+                        </div>
                     </div>
+
+                    <!-- СЛАЙД 4 -->
                     <div class="tab_content_block">
-                        <h4>remove()</h4>
-                        <p>Метод remove позволяет удалить класс из списка классов элемента...</p>
+                        <img src="img/gravity-fallsd.webp"
+                             alt="Dipper Pines">
+                        <div class="tab_content_text">
+                            <h4>Dipper Pines()</h4>
+                            <p>12-летний мальчик, близнец Мэйбл. Любознательный, умный и серьёзный. Летом приезжает в Гравити Фолз к дяде Стэну. Находит загадочный дневник №3 и начинает расследовать тайны города. Настоящее имя — Мэйсон Пайнс.</p>
+                        </div>
                     </div>
+
+                    <!-- СЛАЙД 5 -->
                     <div class="tab_content_block">
-                        <h4>contains()</h4>
-                        <p>Метод contains позволяет проверить, содержит ли элемент определенный класс...</p>
+                        <img src="img/zus.webp"
+                             alt="Soos Ramirez">
+                        <div class="tab_content_text">
+                            <h4>Soos Ramirez</h4>
+                            <p>Добродушный, немного простоватый, но золотой человек. Помощник в «Хижине чудес». Очень любит Стэна и близнецов, почти как родных.</p>
+                        </div>
                     </div>
+
+                    <!-- ==== ВКЛАДКИ ==== -->
                     <div class="tab_content_items">
-                        <div class="tab_content_item tab_content_item_active">Делегирование событий</div>
-                        <div class="tab_content_item">Class List</div>
-                        <div class="tab_content_item">add()</div>
-                        <div class="tab_content_item">remove()</div>
-                        <div class="tab_content_item">contains()</div>
+                        <div class="tab_content_item tab_content_item_active">Mabel Pines</div>
+                        <div class="tab_content_item">Wendy Corduroy</div>
+                        <div class="tab_content_item">brothers Pines</div>
+                        <div class="tab_content_item">Dipper Pines</div>
+                        <div class="tab_content_item">Soos Ramirez</div>
                     </div>
                 </div>
+
             </div>
         </div>
     </div>
 
+    <!-- ==================== ОСТАЛЬНЫЕ БЛОКИ ==================== -->
     <div class="converter">
         <div class="container">
             <h3>CONVERTER</h3>
@@ -130,11 +169,12 @@
     </div>
 </div>
 
+<!-- ==================== MODAL ==================== -->
 <div class="modal">
     <div class="modal_dialog">
         <div class="modal_content">
             <form action="#">
-                <div class="modal_close">&times;</div>
+                <div class="modal_close">x</div>
                 <div class="modal_title">Мы свяжемся с вами как можно быстрее!</div>
                 <input required placeholder="Ваше имя" name="name" type="text" class="modal_input">
                 <input required placeholder="Ваш номер телефона" name="phone" type="phone" class="modal_input">
@@ -144,7 +184,8 @@
     </div>
 </div>
 
-</body>
+<!-- Скрипты -->
 <script src="../js/lesson.js"></script>
 <script src="../js/modal.js"></script>
+</body>
 </html>
